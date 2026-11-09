@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-09: Rewrite profile for visibility
+
+### Changed
+
+- Rewrote the profile README around public, verifiable work.
+- Added a Selected results section and a Featured work table.
+- Removed sections that pointed to repos that are not public.
+- Removed the email badge, view counter and stats cards.
+
+### Notes
+
+- The employer name stays out of the README, in line with the 1 Nov change.
+
 ## 2026-11-01: Remove employer affiliation
 
 ### Changed

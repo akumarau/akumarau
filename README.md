@@ -1,69 +1,68 @@
-<h1 align="center">Hi, I'm Anupam 👋</h1>
+<h1 align="center">Anupam Kumar</h1>
 
 <p align="center">
-  <b>Sr. Supportability Program Manager</b> · Sydney, Australia 🇦🇺<br>
-  Driving revenue growth &amp; cost optimisation across enterprise and on-prem technology · Master's in Applied Finance (UNSW, 2026)
+  <b>Senior Supportability Program Manager</b> · Sydney, Australia<br>
+  I turn support data into cost and revenue decisions. I build AI agents that do the analysis.
 </p>
 
 <p align="center">
-  <a href="mailto:anupam.kumar@outlook.com"><img src="https://img.shields.io/badge/Email-anupam.kumar%40outlook.com-blue?style=flat-square&logo=microsoftoutlook&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/akumarau"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <img src="https://komarev.com/ghpvc/?username=akumarau&style=flat-square&color=blue" alt="Profile views">
+  <a href="https://www.linkedin.com/in/akumarau"><img src="https://img.shields.io/badge/LinkedIn-akumarau-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://asterward.com.au"><img src="https://img.shields.io/badge/Asterward-asterward.com.au-111111?style=flat-square" alt="Asterward"></a>
 </p>
 
 ---
 
-### 🧭 About me
+### What I do
 
-I run programs for enterprise and on-prem technologies, making complex commercial products serviceable, diagnosable, and genuinely supportable at scale. My work sits where deep technical detail meets business impact: I drive **both revenue growth and cost optimisation** through data-driven programs, and turn technical outcomes into measurable customer value.
+I have spent 15+ years in enterprise technology support.
+Eight years as an escalation engineer. Seven years running supportability programs for Windows commercial and on premises products.
 
-Outside the day job I completed a **Master's in Applied Finance at UNSW** in 2026. I build AI agents through **[Asterward](https://asterward.com.au)**, work through **Azure and Microsoft 365 certifications**, and point telescopes and cameras at things that are very near or very far away.
+My work connects engineering detail to business outcomes.
+I find where support cost leaks, model the fix, and run the program that lands it.
 
-- 🔭 Currently: building AI agents at [Asterward](https://asterward.com.au) · Azure / M365 certification track
-- 🧩 At work: program &amp; portfolio management, customer success, revenue growth &amp; cost optimisation, applied AI and data
-- 📷 Behind the camera: a genre-agnostic photographer — from macro to portraiture to astro, and almost everything in between
-- 🧭 A storyteller at heart: I bring back stories (and images) from the places I travel
-- 🥾 Off the clock: travelling, hiking, and training for strength &amp; endurance
-- 📚 Always reading: philosophy &amp; history
+I completed a Master of Applied Finance at UNSW in 2026.
+I use that training to put a dollar value on operational decisions.
 
----
+### Selected results
 
-### 🛠️ Tools &amp; tech I work with
+- 38% support cost reduction delivered through supportability programs
+- An AI business analyst agent used by about 93 program managers
+- Hackathon winner, 2025
 
-![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![M365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+### Featured work
+
+| Project | What it shows |
+|---|---|
+| [The Transfer Tax](https://github.com/akumarau/transfer-tax) | A runnable model of what each case handoff costs, and when one owner beats routing. |
+| [Supportability Value Toolkit](https://github.com/akumarau/supportability-value-toolkit) | An ROI model that converts supportability work into cost savings and protected revenue. |
+| [Multi Agent Supportability Lab](https://github.com/akumarau/multi-agent-supportability-lab) | An offline lab comparing one model with a bounded team of agents, with explicit model routing. |
+| [Finance Notebooks](https://github.com/akumarau/finance-notebooks) | Equity valuation and personal finance models, built from first principles. |
+| [FrameWise](https://github.com/akumarau/Framewise) | A Streamlit app that recommends a lean camera kit for a shoot. |
+| [Calendar Feeds](https://github.com/akumarau/asterward-calendar-feeds) | Subscribable calendars published through GitHub Pages and refreshed by Python. |
+
+### How I work
+
+- Evidence first. Every number in a repo can be rerun.
+- No employer or customer data appears here.
+- Small, honest releases. Each README states its status.
+
+### Tools
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
+### Away from the keyboard
+
+Photography across every genre, from macro to deep sky astro.
+Hiking, travel, and training for strength and endurance.
+Reading philosophy and history.
 
 ---
 
-### 📌 What you'll find here
-
-I use GitHub to **learn in public** and keep notes, scripts, and analysis I find useful — leaning more toward docs and notebooks than shipping software.
-
-- 🤖 **Asterward agents and research**: tools and public research behind [asterward.com.au](https://asterward.com.au)
-- 📓 **Applied finance notes &amp; notebooks** — study material and data explorations from my Master's
-- ⚙️ **Automation snippets** — small PowerShell / scripting helpers for Windows &amp; M365 workflows
-- 🗒️ **Cert study logs** — structured notes as I work through Azure and Microsoft 365 exams
-- 🌌 **Astrophotography** — acquisition notes and processing workflows from my imaging rig
-
----
-
-### 📊 GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=akumarau&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akumarau&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akumarau&hide_border=true" alt="Streak">
-</p>
-
----
-
-<p align="center"><i>"The unexamined life is not worth living." — Socrates</i></p>
+<p align="center"><i>"The unexamined life is not worth living." (Socrates)</i></p>
