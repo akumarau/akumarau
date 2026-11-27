@@ -34,10 +34,10 @@ I use that training to put a dollar value on operational decisions.
 | Project | What it shows |
 |---|---|
 | [The Transfer Tax](https://github.com/akumarau/transfer-tax) | A runnable model of what each case handoff costs, and when one owner beats routing. |
-| [Supportability Value Toolkit](https://github.com/akumarau/supportability-value-toolkit) | An ROI model that converts supportability work into cost savings and protected revenue. |
+| [Asterward Supportability Toolkit](https://github.com/akumarau/asterward-supportability-toolkit) | An ROI model that converts supportability work into cost savings and protected revenue. |
 | [Multi Agent Supportability Lab](https://github.com/akumarau/multi-agent-supportability-lab) | An offline lab comparing one model with a bounded team of agents, with explicit model routing. |
 | [Finance Notebooks](https://github.com/akumarau/finance-notebooks) | Equity valuation and personal finance models, built from first principles. |
-| [FrameWise](https://github.com/akumarau/Framewise) | A Streamlit app that recommends a lean camera kit for a shoot. |
+| [Asterward Framewise](https://github.com/akumarau/asterward-framewise) | A Streamlit app that recommends a lean camera kit for a shoot. |
 | [Calendar Feeds](https://github.com/akumarau/asterward-calendar-feeds) | Subscribable calendars published through GitHub Pages and refreshed by Python. |
 
 ### How I work
