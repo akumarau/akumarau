@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-12-10: Add a route back to The Evidence Ledger
+
+### Changed
+
+- Added a newsletter badge for The Evidence Ledger.
+- Added a Start here table that maps each LinkedIn article to its repo.
+- Added Asterward Diffusion Ledger to Featured work.
+- Added a views are my own line to How I work.
+
+### Notes
+
+- The employer name stays out of the README, in line with the 1 Nov change.
+
 ## 2026-11-09: Rewrite profile for visibility
 
 ### Changed
