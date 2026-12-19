@@ -19,7 +19,7 @@ Each repo below holds the working behind one of my LinkedIn articles.
 
 | Article | Code |
 |---|---|
-| [Your AI dashboard shows activity. Your CFO wants evidence.](https://www.linkedin.com/pulse/your-ai-dashboard-shows-activity-cfo-wants-evidence-anupam-kumar-ia0xe/) | [asterward-diffusionledger](https://github.com/akumarau/asterward-diffusionledger) |
+| [Your AI dashboard shows activity. Your CFO wants evidence.](https://www.linkedin.com/pulse/your-ai-dashboard-shows-activity-cfo-wants-evidence-anupam-kumar-ia0xe/) | [asterward-assay](https://github.com/akumarau/asterward-assay) |
 | [The Transfer Tax](https://www.linkedin.com/pulse/transfer-tax-anupam-kumar-girne/) | [transfer-tax](https://github.com/akumarau/transfer-tax) |
 | [Supportability Is Not Just a Cost Centre](https://www.linkedin.com/pulse/supportability-just-cost-centre-anupam-kumar-updpe/) | [multi-agent-supportability-lab](https://github.com/akumarau/multi-agent-supportability-lab) |
 
@@ -47,7 +47,7 @@ I use that training to put a dollar value on operational decisions.
 
 | Project | What it shows |
 |---|---|
-| [Asterward Diffusion Ledger](https://github.com/akumarau/asterward-diffusionledger) | Evidence packs a finance reviewer can attest and an auditor can verify alone. |
+| [Asterward Assay](https://github.com/akumarau/asterward-assay) | Evidence packs a finance reviewer can attest and an auditor can verify alone. |
 | [The Transfer Tax](https://github.com/akumarau/transfer-tax) | A runnable model of what each case handoff costs, and when one owner beats routing. |
 | [Asterward Supportability Toolkit](https://github.com/akumarau/asterward-supportability-toolkit) | An ROI model that converts supportability work into cost savings and protected revenue. |
 | [Multi Agent Supportability Lab](https://github.com/akumarau/multi-agent-supportability-lab) | An offline lab comparing one model with a bounded team of agents, with explicit model routing. |

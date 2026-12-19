@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-19: Use the Asterward Assay name
+
+### Changed
+
+- Asterward Diffusion Ledger is now Asterward Assay in Start here and
+  Featured work, and both links point at the renamed repository.
+- Earlier entries keep the former name as written at the time.
+
 ## 2026-12-10: Add a route back to The Evidence Ledger
 
 ### Changed
