@@ -53,7 +53,7 @@ I use that training to put a dollar value on operational decisions.
 | [Multi Agent Supportability Lab](https://github.com/akumarau/multi-agent-supportability-lab) | An offline lab comparing one model with a bounded team of agents, with explicit model routing. |
 | [Finance Notebooks](https://github.com/akumarau/finance-notebooks) | Equity valuation and personal finance models, built from first principles. |
 | [Asterward Framewise](https://github.com/akumarau/asterward-framewise) | A Streamlit app that recommends a lean camera kit for a shoot. |
-| [Calendar Feeds](https://github.com/akumarau/asterward-calendar-feeds) | Subscribable calendars published through GitHub Pages and refreshed by Python. |
+| [Calendar Feeds](https://github.com/akumarau/calendar) | Subscribable calendars published through GitHub Pages and refreshed by Python. |
 
 ### How I work
 
